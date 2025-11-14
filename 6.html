@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>Random</button>
+    <div></div>
+
+    <script>
+        let b = document.querySelector("button");
+        let div = document.querySelector("div");
+
+        b.addEventListener("click", () => {
+            let min = Number(prompt("Informe o valor mínimo do intervalo:"));
+            let max = Number(prompt("Informe o valor máximo do intervalo:"));
+
+            
+            let random = Math.random() * (max - min) + min;
+
+            console.log(random);
+            div.innerHTML = random;
+        });
+    </script>
+</body>
+</html>

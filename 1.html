@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula JavaScript</title>
+</head>
+<body>
+
+    <h2>JavaScript</h2>
+
+    <button onclick="alert('Olá mundão perdido!')">Clique em mim!</button>
+    <button id="botao1">Clique em mim também!</button>
+
+    <script>
+        
+        function clicaemMim() {
+            alert("Olá mundão perdido, código na tag Script!");
+            return "Bla";
+        }
+
+        
+        window.onload = function() {
+            const botao1 = document.getElementById("botao1");
+            botao1.addEventListener("click", clicaemMim);
+        };
+    </script>
+    
+
+</body>
+</html>
